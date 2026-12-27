@@ -1,0 +1,17 @@
+factor,band,default_rate_%,applicants
+Credit score,580 or less,50.2,233
+Credit score,581-640,35.6,334
+Credit score,641-700,17.7,419
+Credit score,Above 700,10.0,469
+Past late payments,0,17.1,1075
+Past late payments,1,34.1,293
+Past late payments,2 or more,62.1,132
+Debt-to-income ratio,0.30 or less,12.8,290
+Debt-to-income ratio,0.31-0.40,18.2,324
+Debt-to-income ratio,0.41-0.50,19.8,344
+Debt-to-income ratio,Above 0.50,37.3,509
+Employment type,Government,8.8,273
+Employment type,Salaried (Private),20.7,695
+Employment type,Self-Employed,24.8,290
+Employment type,Gig/Contract,49.5,190
+Employment type,Unemployed,61.5,52
