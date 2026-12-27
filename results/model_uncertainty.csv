@@ -1,0 +1,6 @@
+Model,ROC-AUC,95% low,95% high,Gap to Random Forest (95% range),Real difference?
+Random Forest,0.757,0.693,0.816,,
+MLP,0.756,0.69,0.82,-0.030 to +0.030,Not shown
+XGBoost,0.741,0.673,0.804,-0.004 to +0.038,Not shown
+Logistic Regression,0.735,0.67,0.797,-0.016 to +0.058,Not shown
+Decision Tree,0.662,0.585,0.736,+0.038 to +0.150,Yes
