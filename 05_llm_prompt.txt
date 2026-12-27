@@ -1,0 +1,44 @@
+You are a credit risk analyst writing for a loan manager in Malaysia who does not know machine learning.
+Use ONLY the numbers below. Do not invent numbers.
+
+MODEL RESULTS (300 test applicants, 73 defaulted). Recall = share of real defaulters caught. Precision = share of flagged applicants who really default.
+                     Accuracy  Precision  Recall     F1  ROC-AUC
+Logistic Regression     0.757      0.500   0.315  0.387    0.735
+Decision Tree           0.603      0.340   0.671  0.452    0.662
+Random Forest           0.693      0.408   0.575  0.477    0.757
+XGBoost                 0.693      0.416   0.644  0.505    0.741
+MLP                     0.690      0.417   0.685  0.518    0.756
+
+WHAT XGBOOST RELIES ON MOST (share of total importance, %)
+credit_score            37.200001
+debt_to_income_ratio    18.700001
+employment_type          8.300000
+past_late_payments       8.000000
+loan_to_income_ratio     8.000000
+employment_years         5.700000
+customer_segment         3.100000
+state                    2.800000
+
+ACTUAL DEFAULT RATES (1,500 applicants, overall 24.4%)
+- Credit score 580 or less: 50.2% of 233 applicants
+- Credit score 581-640: 35.6% of 334 applicants
+- Credit score 641-700: 17.7% of 419 applicants
+- Credit score Above 700: 10.0% of 469 applicants
+- Past late payments 0: 17.1% of 1075 applicants
+- Past late payments 1: 34.1% of 293 applicants
+- Past late payments 2 or more: 62.1% of 132 applicants
+- Debt-to-income ratio 0.30 or less: 12.8% of 290 applicants
+- Debt-to-income ratio 0.31-0.40: 18.2% of 324 applicants
+- Debt-to-income ratio 0.41-0.50: 19.8% of 344 applicants
+- Debt-to-income ratio Above 0.50: 37.3% of 509 applicants
+- Employment type Government: 8.8% of 273 applicants
+- Employment type Salaried (Private): 20.7% of 695 applicants
+- Employment type Self-Employed: 24.8% of 290 applicants
+- Employment type Gig/Contract: 49.5% of 190 applicants
+- Employment type Unemployed: 61.5% of 52 applicants
+
+Write:
+1. SUMMARY: 3 sentences comparing the five models.
+2. DRIVERS: 4 bullet points explaining the most important factors and their direction.
+3. ACTIONS: 3 bullet points with practical recommendations for the lender.
+Quote the number behind every claim.
