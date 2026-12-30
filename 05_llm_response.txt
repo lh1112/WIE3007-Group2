@@ -1,0 +1,16 @@
+**SUMMARY**
+
+The five machine learning models (Logistic Regression, Decision Tree, Random Forest, XGBoost, and MLP) have varying levels of performance in predicting loan defaults. XGBoost and Random Forest have the highest accuracy (0.757 and 0.693, respectively), while Decision Tree has the highest recall (0.671). The models also have different strengths in identifying key factors contributing to loan defaults.
+
+**DRIVERS**
+
+• The most important factor in predicting loan defaults is the credit score, with 37.2% of the total importance attributed to it.
+• The debt-to-income ratio is the second most important factor, accounting for 18.7% of the total importance.
+• The employment type is also a significant factor, with 8.3% of the total importance attributed to it.
+• Past late payments are another crucial factor, with 8% of the total importance attributed to it.
+
+**ACTIONS**
+
+• The lender should prioritize credit scoring when evaluating loan applications, as it is the most important factor in predicting loan defaults (37.2% of total importance).
+• The lender should also consider the debt-to-income ratio when assessing loan risk, as it is the second most important factor (18.7% of total importance).
+• The lender should implement a robust system to track and manage past late payments, as it is a significant factor in predicting loan defaults (8% of total importance).

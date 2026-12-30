@@ -1,0 +1,11 @@
+LLM claim,Our numbers,Verdict
+XGBoost accuracy is 0.757,0.693 (0.757 belongs to Logistic Regression),WRONG
+Random Forest is among the two highest accuracies (0.693),"0.693 is right, but Logistic Regression is highest and XGBoost ties at 0.693",MISLEADING
+Decision Tree has the highest recall (0.671),Highest is MLP (0.685); Decision Tree is 0.671,WRONG
+Credit score = 37.2% of importance,37.2%,CORRECT
+Debt-to-income ratio = 18.7%,18.7%,CORRECT
+Employment type = 8.3%,8.3%,CORRECT
+Past late payments = 8%,8.0%,CORRECT
+Explains the direction of each driver (we asked for this),Not given for any driver,MISSING
+Prioritise credit score and debt ratio when assessing loans,Default rate 50% at 580 or less vs 10% above 700; 37% at debt ratio above 0.50 vs 13% at 0.30 or less,SUPPORTED
+Track past late payments,Default rate 62% with 2 or more vs 17% with none,SUPPORTED
