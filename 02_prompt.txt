@@ -1,1 +1,8 @@
-# Option 2 AI Prompt Log
+# Option 2 (Luqman) AI Prompt Log
+AI - Assistance Summary
+- Added human-label audit columns to manual_audit_sample.csv for reviewing output.
+- Used prompts to extract structured sentiment, risk level and customer segment.
+
+Manual Verification :
+- Checked value counts for sentiment, risk level and customer segment.
+- Reviewed the samples against human judgement.
